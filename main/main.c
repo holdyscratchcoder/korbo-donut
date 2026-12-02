@@ -99,15 +99,16 @@ int main(int argc, char **argv) {
 		[2] = "Also try Lily Skate!",
 		[3] = "Better than Wii Donut!",
 		[4] = "(\"Doughnut\" if you're british)",
-		[5] = "Korbo loves you <3",
+		[5] = "Holdy loves you <3",
 		[6] = "Did you know you can change the music?",
 		[7] = "GBA Donut: Gone but not forgotten </3",
 		[8] = "You best not forget The Bob Incident.",
-		[9] = "so there's this series called HLVRAI and it",
-		[10] = "You LOVE Shit River. You LOVE it.",
+		[9] = "Steven Universe!",
+		[10] = ":)",
 		[11] = "The most over-engineered Wii/GC homebrew!",
 		[12] = "As seen on Jiga Tech!",
-		[13] = "BlueSheep was here!"
+		[13] = "(who ever the heck BlueSheep is) was here!"
+   [14] = "Homer droped his donut!"
 	};
 
 	const char *eggSplashMessages[4] = {

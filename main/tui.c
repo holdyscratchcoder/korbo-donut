@@ -239,7 +239,7 @@ static char *menu_main[] = {
 };
 
 static char *menu_info[] = {
-	"Originally based off \"Wii Donut\" by emilydaemon",
+	"Originally based off \"Korbos Donut Shop"\by Korbo soft and \"Wii Donut\" by emilydaemon",
 	"Written, and otherwise created by Korbo Q. Lamp (Korbosoft)",
 	"Press A to toggle manual (controlled by sticks)"
 };

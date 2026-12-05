@@ -7,3 +7,4 @@ cloobert.jpg is a load bearing image btw
 this is a mod of a mod of a port :O
 
 future projects: add more flavors
+no gc version sorry if you want it u compile it
